@@ -1,0 +1,1 @@
+Rechne die Größe in die angegebene Einheit um. Es kommen vier Aufgaben nacheinander; jede richtige Antwort bringt 2 Punkte, ein Tipp kostet 1 Punkt.
